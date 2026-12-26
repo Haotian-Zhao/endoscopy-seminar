@@ -116,7 +116,7 @@ a:focus-visible {
   white-space: nowrap;
 }
 
-.schedule td:last-child {
+.schedule td:last-child a {
   white-space: nowrap;
 }
 
